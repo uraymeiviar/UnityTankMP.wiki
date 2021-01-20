@@ -19,3 +19,5 @@ proses development dari tahap-2 ke tahap-3 diharapkan dapat memberikan gambaran 
 Pembaca dapat membaca dan mengikuti tutorial [original](https://learn.unity.com/project/tanks-tutorial) untuk mendapatkan gambaran bagaimana gameplay dari project dan bagaimana game tersebut di buat, namun tahap-2 tutorial ini hanya menggunakan asset dan gameplay dari tahap-1, seluruh strutktur logic akan berbeda dengan project original walaupun targetnya tetap game yang sama dengan project original
 
 dengan mengikuti tutorial original dan tutorial tahap-2 diharapkan memberikan gambaran dan perbandingan bagaimana perbedaan perencanaan game development untuk target offline (original tutorial) dan target networked game
+
+[[ Next : Git Branches and Releases ]](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)

@@ -10,3 +10,5 @@ terdapat 3 branch utama
 * mod net
 
   branch ini merupakan modifikasi game sehingga bisa dimainkan multiplayer, seluruh code menggunakan basis code yang sama dari branch mod
+
+[[ Next : Game Architecture ]](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)

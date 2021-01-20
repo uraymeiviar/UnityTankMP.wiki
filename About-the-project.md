@@ -1,4 +1,8 @@
+![Original Tutorial](https://user-images.githubusercontent.com/4237078/105229260-3e194e80-5b96-11eb-862e-d9e23090777e.JPG)
+
 Project ini merupakan modifikasi dari tutorial Unity di [Unity Learn](https://learn.unity.com/project/tanks-tutorial?uv=5.x), 90% asset berasal dari project unity learn tersebut, namun seluruh script dan game logic menggunakan code baru yang disesuaikan untuk target tutorial ini yaitu mengenai multiplayer game
+
+![Networked Game](https://user-images.githubusercontent.com/4237078/105229026-e975d380-5b95-11eb-85e6-f57998835655.JPG)
 
 Arsitektur dari game dibuat sedemikian rupa sehingga mempermudah pemahaman dalam proses development multiplayer game. Tutorial akan melalui 4 tahap utama development yaitu
 1. import original project dari [Unity Learn](https://learn.unity.com/project/tanks-tutorial)

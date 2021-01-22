@@ -5,6 +5,9 @@ todo: game round
 game mechanic
 
 todo: tank hit point
+todo: tank drive
+todo: gun loading
+todo: gun aiming
 todo: tank shell and explosion
 
 gameplay

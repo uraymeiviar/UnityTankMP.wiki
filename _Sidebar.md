@@ -2,6 +2,7 @@
 * [Git Branches and Releases](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)
 * [Game Architecture](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)
   * [Project Structure](https://github.com/uraymeiviar/UnityTankMP/wiki/Project-Structure)
+  * [Tank GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Tank-GameObject)
 * [Game Logic](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Logic)
   * [Round Starting Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Round-Starting-Sequence)
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)

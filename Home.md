@@ -1,10 +1,10 @@
 Run Game on [Web](https://uraymeiviar.github.io/UnityTankMP/)
 
-Part 1 - Introduction
+# Part 1 - Introduction
 * [About the project](https://github.com/uraymeiviar/UnityTankMP/wiki/About-the-project)
 * [Git Branches and Releases](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)
 
-Part 2 - The Game
+# Part 2 - The Game
 
 akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
 
@@ -17,7 +17,7 @@ akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)
   * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)
 
-part 3 - Multiplayer
+# part 3 - Multiplayer
 
 implementasi networked game secara bertahap, dari basic offline game
 

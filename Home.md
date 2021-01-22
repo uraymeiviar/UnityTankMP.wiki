@@ -1,7 +1,12 @@
 Run Game on [Web](https://uraymeiviar.github.io/UnityTankMP/)
 
+Part 1 - Introduction
 * [About the project](https://github.com/uraymeiviar/UnityTankMP/wiki/About-the-project)
 * [Git Branches and Releases](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)
+
+Part 2 - The Game
+akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
+
 * [Game Architecture](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)
   * [Project Structure](https://github.com/uraymeiviar/UnityTankMP/wiki/Project-Structure)
   * [Tank GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Tank-GameObject)
@@ -10,4 +15,13 @@ Run Game on [Web](https://uraymeiviar.github.io/UnityTankMP/)
   * [Round Starting Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Round-Starting-Sequence)
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)
   * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)
+
+part 3 - Multiplayer
 * Basic Networked Implementation
+* Network Improvements
+  * Deterministic Ballistic
+  * Pre-delayed event and timesync
+  * ClientSide Prediction
+  * Prediction correction and smoothing
+  * Game Lobby and room creation
+  * Cloud leaderboard and player account

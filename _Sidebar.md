@@ -4,7 +4,7 @@
   * [Project Structure](https://github.com/uraymeiviar/UnityTankMP/wiki/Project-Structure)
   * [Tank GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Tank-GameObject)
   * [GameManager Object](https://github.com/uraymeiviar/UnityTankMP/wiki/GameManager-Object)
-* [Game Logic](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Logic)
+* [Game Logic & Mechanic](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Logic-&-Mechanic)
   * [Round Starting Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Round-Starting-Sequence)
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)
   * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)

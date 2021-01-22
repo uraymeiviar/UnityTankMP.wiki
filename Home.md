@@ -5,6 +5,7 @@ Part 1 - Introduction
 * [Git Branches and Releases](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)
 
 Part 2 - The Game
+
 akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
 
 * [Game Architecture](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)
@@ -17,6 +18,9 @@ akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
   * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)
 
 part 3 - Multiplayer
+
+implementasi networked game secara bertahap, dari basic offline game
+
 * Basic Networked Implementation
 * Network Improvements
   * Deterministic Ballistic

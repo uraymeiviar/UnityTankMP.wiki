@@ -6,5 +6,5 @@ Run Game on [Web](https://uraymeiviar.github.io/UnityTankMP/)
 * [Game Logic](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Logic)
   * [Round Starting Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Round-Starting-Sequence)
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)
-  * Gun Control Sequence
+  * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)
 * Basic Networked Implementation

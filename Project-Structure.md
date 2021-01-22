@@ -10,4 +10,4 @@ hierarchy utama dari game hanya akan berisi object `GameManager`, object `Arena`
 
 gameobject `SpawnPoint` merupakan placeholder untuk titik re-spawn player, object ini diletakkan didalam prefab arena sehingga level designer dapat mudah mengatur posisi start awal dari tank
  
-
+[ Next : [Tank GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Tank-GameObject) ]

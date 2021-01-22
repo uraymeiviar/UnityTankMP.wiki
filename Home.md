@@ -23,8 +23,9 @@ implementasi networked game secara bertahap, dari basic offline game
 
 * Basic Networked Implementation
 * Network Improvements
+  * Game state synchronization
   * Deterministic Ballistic
-  * Pre-delayed event and timesync
+  * Pre-delayed event and TimeSync
   * ClientSide Prediction
   * Prediction correction and smoothing
   * Game Lobby and room creation

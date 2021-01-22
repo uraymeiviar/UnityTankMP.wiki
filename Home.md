@@ -17,7 +17,7 @@ akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
   * [Drive Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Drive-Control-Sequence)
   * [Gun Control Sequence](https://github.com/uraymeiviar/UnityTankMP/wiki/Gun-Control-Sequence)
 
-# part 3 - Multiplayer
+# Part 3 - Multiplayer
 
 implementasi networked game secara bertahap, dari basic offline game
 

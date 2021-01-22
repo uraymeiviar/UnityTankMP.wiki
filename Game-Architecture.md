@@ -62,3 +62,5 @@ class Tank akan memiliki multiple controller yang diturunkan dari base class Tan
   class ini mengatur bagaimana tank akan bergerak, dimana pergerakannya akan mengikuti output dari `TankDriveController`
 
 ![class diagram](https://user-images.githubusercontent.com/4237078/105230234-a0bf1a00-5b97-11eb-8a8b-d23e10df19df.JPG)
+
+[ next : [Project Structure](https://github.com/uraymeiviar/UnityTankMP/wiki/Project-Structure) ]

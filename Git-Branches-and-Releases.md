@@ -11,4 +11,7 @@ terdapat 3 branch utama
 
   branch ini merupakan modifikasi game sehingga bisa dimainkan multiplayer, seluruh code menggunakan basis code yang sama dari branch mod
 
+binary download untuk tiap platform dapat dilihat di [ [Releases Page](https://github.com/uraymeiviar/UnityTankMP/releases) ]
+game juga tersedia dalam bentuk [Web Player (webGL)](https://uraymeiviar.github.io/UnityTankMP/) yang bisa dijalankan didalam web browser secara online (networked), tested di google chrome
+
 [[ Next : Game Architecture ]](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)

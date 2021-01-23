@@ -65,3 +65,5 @@ public OnNetworkInstantiateMesage(InstantiateMesage message)
 ```
 
 setelah kedua sisi meng-instantiate prefab `TankShell` ini, maka pergerakan peluru di setiap client akan sama, karena masing-masing menggunakan initial velocity yang sama, dan script behavior yang sama yaitu `RigidBody` dimana, physics engine unity akan menggerakkan gameobject ini sesuai dengan parameter gravitasi yang disepakati dan parameter velocity yang diterima
+
+sedangkan data yang dikirimkan via network hanyalah data `InstantiateMessage`, ketika pertama kali player menembakkan peluru ini

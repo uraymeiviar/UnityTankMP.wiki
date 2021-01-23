@@ -25,7 +25,7 @@ implementasi networked game secara bertahap, dari basic offline game
 * [Basic Networked Implementation](https://github.com/uraymeiviar/UnityTankMP/wiki/Basic-Networked-Implementation)
   * [Network game session](https://github.com/uraymeiviar/UnityTankMP/wiki/Network-Game-Session)
   * [Local & Remote GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Local-&-Remote-GameObject)
-  * Network GameObject Lifetime
+  * [Network GameObject Lifetime](https://github.com/uraymeiviar/UnityTankMP/wiki/Network-GameObject-Lifetime)
   * Synchronization Methods
 * Network Improvements
   * Game state synchronization

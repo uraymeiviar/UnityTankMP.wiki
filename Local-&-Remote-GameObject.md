@@ -68,7 +68,7 @@ setelah kedua sisi meng-instantiate prefab `TankShell` ini, maka pergerakan pelu
 
 sedangkan data yang dikirimkan via network hanyalah data `InstantiateMessage`, ketika pertama kali player menembakkan peluru ini
 
-#Network View
+# Network View
 
 Dengan konsep object replikasi seperti contoh diatas, maka sinkronisasi dari tiap gameobject dapat dilakukan oleh script behaviour yang berjalan dimasing-masing object, dimana setiap gameobject bertanggung jawab untuk mensinkronkan attribute dan property dia kepada padanan atau replika object dia di sisi remote, sedangkan script behaviour yang berjalan di sisi remote bertanggung jawab untuk menerima update dari attribute dan meng-aplikasi-kan data tersebut pada objek replika yang sudah di-instantiate
 

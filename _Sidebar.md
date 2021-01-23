@@ -1,6 +1,7 @@
 [ [Home](https://github.com/uraymeiviar/UnityTankMP/wiki) ]
 * [About the project](https://github.com/uraymeiviar/UnityTankMP/wiki/About-the-project)
 * [Git Branches and Releases](https://github.com/uraymeiviar/UnityTankMP/wiki/Git-Branches-and-Releases)
+* [Prerequisite](https://github.com/uraymeiviar/UnityTankMP/wiki/Prerequisite)
 * [Game Architecture](https://github.com/uraymeiviar/UnityTankMP/wiki/Game-Architecture)
   * [Project Structure](https://github.com/uraymeiviar/UnityTankMP/wiki/Project-Structure)
   * [Tank GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Tank-GameObject)

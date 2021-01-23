@@ -23,7 +23,7 @@ akan dijelaskan dengan singkat bagaimana game ini dibuat dan bekerja
 implementasi networked game secara bertahap, dari basic offline game
 
 * [Basic Networked Implementation](https://github.com/uraymeiviar/UnityTankMP/wiki/Basic-Networked-Implementation)
-  * Network game session
+  * [Network game session](https://github.com/uraymeiviar/UnityTankMP/wiki/Network-Game-Session)
   * Local & Remote GameObject
   * Netowork GameObject Lifetime
   * Synchronization Methods

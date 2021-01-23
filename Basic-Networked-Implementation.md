@@ -1,0 +1,11 @@
+Sampai titik ini diharapkan pembaca, dapat mencoba sendiri demo game versi offline nya, dan melihat sendiri bagaimana game dan codenya disusun untuk mendapatkan gambaran bagaimana komponen kontroler ataupun gameobject tersusun didalam game
+
+Setelah game bisa dimainkan secara offline, kita akan melakukan modifikasi dari existing code sehingga pemain kedua yang asalnya sharing input (keyboard) dapat mengontrol tank nya lewat remote. 
+
+Pada prinsipnya kita hanya perlu merubah input kontrol yang asalnya masuk dari key di keyboard untuk player kedua, menjadi input dari keyboard via network, yaitu dengan mengirimkan data atau event ketika key ditekan (atau dilepas), dan ketika data/event diterima di receiver, game di remote dapat melakukan emulasi seolah-olah key untuk player kedua telah ditekan (atau dilepas), dengan demikian perubahan yang hanya perlu dilakukan adalah merubah class `TankControlInput` untuk player kedua untuk menerima data dari network
+
+Walaupun dengan cara tersebut game dapat dimainkan secara online multiplayer, tetapi akan terdapat beberapa issue, diantaranya :
+* ada latency ketika key ditekan sampai diterima di sisi remote dan dilakukan emulasi key tertekan
+* akan terlalu banyak event key press/released apabila pemain melakukan repetitive key press, dan setiap event key press belum tentu merubah state dari object didalam game, atau perubahan akibat key press itu tidak terlalu terlihat atau signifikan, sehingga akan banyak data terbuang percuma
+* setiap data yang dikirim tidak terjamin akan diterima, data bisa saja hilang, rusak, atau datang tidak sesuai urutan pengiriman sehingga akan membuat game terlihat ada bug atau tidak konsisten
+* multiplayer game akan banyak menitik beratkan pada prediksi dan interpolasi (akan dibahas kemudian), event key press sangat sulit untuk diprediksi oleh algoritma, akan tetapi  pergerakan gameobject lebih mudah diprediksi, misalnya tank yang berjalan lurus hanya perlu dikirimkan initial velocity dan frame selanjutnya sisi remote dapat melakukan prediksi dimana posisi tank remote itu berada dengan menghitung value velocity dan time elapsed

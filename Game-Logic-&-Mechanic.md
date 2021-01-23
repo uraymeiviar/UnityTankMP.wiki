@@ -39,17 +39,9 @@ selain state dari game, terdapat pula state dari player sendiri
 
 ![gun state](https://user-images.githubusercontent.com/4237078/105611858-7e710a80-5dea-11eb-80a4-5baacd000394.png)
 
+# Tank Shell
+* gameobject TankShell memiliki komponen `RigidBody` dengan initial velocity
+* `TankShell` memiliki lifetime, ketika waktunya habis, game object akan meledak dengan sendirinya, dan dihapuskan dari game
+* `TankShell` dapat meledak ketika life time habis ataupun ketika terjadi collision dengan collider lain
+* `TankShell` akan memberikan damage pada `Tank` pemain ketika `Tank` berada dalam radius explosion dari `TankShell` ketika `TankShell` meledak
 
-game mechanic
-
-todo: tank hit point
-todo: tank drive
-todo: gun loading
-todo: gun aiming
-todo: tank shell and explosion
-
-gameplay
-
-todo: input
-todo: audio
-todo: visual

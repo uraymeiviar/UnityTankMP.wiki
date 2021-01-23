@@ -73,3 +73,7 @@ sedangkan data yang dikirimkan via network hanyalah data `InstantiateMessage`, k
 Dengan konsep object replikasi seperti contoh diatas, maka sinkronisasi dari tiap gameobject dapat dilakukan oleh script behaviour yang berjalan dimasing-masing object, dimana setiap gameobject bertanggung jawab untuk mensinkronkan attribute dan property dia kepada padanan atau replika object dia di sisi remote, sedangkan script behaviour yang berjalan di sisi remote bertanggung jawab untuk menerima update dari attribute dan meng-aplikasi-kan data tersebut pada objek replika yang sudah di-instantiate
 
 konsep setiap object memiliki behaviour yang bertanggung jawab untuk mereplika behaviour object di sisi remote dikenal dengan istilah NetworkView, didalam engine PhotonView, script behaviour yang digunakan adalah `PhotonView`, `PhotonView` diletakkan pada setiap gameobject yang akan melekukan object replication.
+
+Komponen PhotonView yang diletakkan pada GameObject akan melakukan sinkronisasi ID dari gameobject, sedangkan untuk mensinkronisasi data atau attribute lain kita perlu membuat behaviour script yang diturunkan (inhherited) dari class PhotonView ini.
+
+Untuk tahap awal, kita hanya perlu mensinkronisasi transform dari gameobject yang dikontrol pemain, dan PhotonEngine sudah memiliki class turunan `PhotonView` ini yang dinamakan `PhotonTransformView` untuk mensinkronkan transform dari gameobject diamana komponen ini dipasang, dan satu lagi yang akan kita gunakan adalah `PhotonRigidBodyView` untuk mensikronkan attribute rigidbody seperti pergerakan peluru diatas

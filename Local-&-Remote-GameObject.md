@@ -67,3 +67,9 @@ public OnNetworkInstantiateMesage(InstantiateMesage message)
 setelah kedua sisi meng-instantiate prefab `TankShell` ini, maka pergerakan peluru di setiap client akan sama, karena masing-masing menggunakan initial velocity yang sama, dan script behavior yang sama yaitu `RigidBody` dimana, physics engine unity akan menggerakkan gameobject ini sesuai dengan parameter gravitasi yang disepakati dan parameter velocity yang diterima
 
 sedangkan data yang dikirimkan via network hanyalah data `InstantiateMessage`, ketika pertama kali player menembakkan peluru ini
+
+#Network View
+
+Dengan konsep object replikasi seperti contoh diatas, maka sinkronisasi dari tiap gameobject dapat dilakukan oleh script behaviour yang berjalan dimasing-masing object, dimana setiap gameobject bertanggung jawab untuk mensinkronkan attribute dan property dia kepada padanan atau replika object dia di sisi remote, sedangkan script behaviour yang berjalan di sisi remote bertanggung jawab untuk menerima update dari attribute dan meng-aplikasi-kan data tersebut pada objek replika yang sudah di-instantiate
+
+konsep setiap object memiliki behaviour yang bertanggung jawab untuk mereplika behaviour object di sisi remote dikenal dengan istilah NetworkView, didalam engine PhotonView, script behaviour yang digunakan adalah `PhotonView`, `PhotonView` diletakkan pada setiap gameobject yang akan melekukan object replication.

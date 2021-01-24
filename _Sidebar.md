@@ -14,3 +14,4 @@
   * [Network game session](https://github.com/uraymeiviar/UnityTankMP/wiki/Network-Game-Session)
   * [Local & Remote GameObject](https://github.com/uraymeiviar/UnityTankMP/wiki/Local-&-Remote-GameObject)
   * [Network GameObject Lifetime](https://github.com/uraymeiviar/UnityTankMP/wiki/Network-GameObject-Lifetime)
+  * [Synchronization Methods](https://github.com/uraymeiviar/UnityTankMP/wiki/Synchronization-Methods)

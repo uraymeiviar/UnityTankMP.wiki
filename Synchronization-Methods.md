@@ -21,5 +21,26 @@ Sebagai contoh untuk RPC dibuat seolah-olah kita dapat memanggil fungsi/method y
 
 Karena `PhotonView` adalah konsep replication object, maka setiap gameobject yang memiliki component `PhotonView` akan selalu memiki replikanya disisi remote, dengan struktur seperti ini proses sinkronisasi sesama object lokal dan replika-nya dilakukan dengan serialization callback, yaitu method `OnPhotonSerializeView` didalam component photonview di sisi replika dan owner akan dipanggil dengan rate tertentu, kemudian sisi owner ataupun replika dapat mengirimkan atau menerima data didalam method ini
 
+Berikut adalah contoh untuk mensinkronisasi posisi dari gameobject, fungsi OnPhotonSerializeView akan dipanggil berulang sesuai dengan setingan di `PhotonView` gameobject dimana script ini dimasukkan
+
+![script](https://user-images.githubusercontent.com/4237078/105625567-c16bc600-5e5c-11eb-8ad1-3b84195069bd.png)
+
+Ada beberapa hal penting dalam sinkronisasi menggunakan serialization, dimana data adalah berupa stream sehingga, urutan dan besar data harus sama antara pengirim dan penerima, berikut adalah contoh umum dimana sering terjadinya kesalahan
+
+contoh code ini memiliki kesalahan karena ada perbedan jumlah atau besar data yang dikirimkan oleh owner dan data yang dibaca oleh sisi remote
+![send2](https://user-images.githubusercontent.com/4237078/105625921-32ac7880-5e5f-11eb-9073-736ba4fc0131.png)
+
+contoh code ini memiliki kesalahan dalam urutan pengiriman dan urutan pembacaan, dimana akan berakibat nilai posisi akan dimasukkan sebagai nilai rotasi
+![send3](https://user-images.githubusercontent.com/4237078/105625924-393af000-5e5f-11eb-8f0c-a5041de4e532.png)
+
+kadang untuk menghemat data, kita hanya mengirimkan data ketika ada perubahan dari data tersebut, berikut adalah contoh code yang salah
+![send4](https://user-images.githubusercontent.com/4237078/105625927-4061fe00-5e5f-11eb-8622-9c6c39bfa992.png)
+
+dalam code tersebut data posisi dikirimkan hanya ketika terjadi perubahan (`IsPositionChanged == true`), namun di sisi remote ada kemungkinan value dari `IsPositionChanged` ini berbeda dengan pengirim, sehingga dapat berakibat data posisi dikirim, tapi di sisi penerima tidak dibaca apabila `IsPositionChanged` di local bernilai `true` sedangkan disisi remote bernilai `false`
+
+berikut adalah contoh code yang benar, dimana variable tersebut ikut dimasukkan, dan di sisi remote membaca value tersebut terlebih dahulu
+![send5](https://user-images.githubusercontent.com/4237078/105625933-4657df00-5e5f-11eb-8e0f-fa4388b7f29e.PNG)
+
+
 ## Photon RPC
 ## Photon Event

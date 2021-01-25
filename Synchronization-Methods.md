@@ -47,4 +47,61 @@ berikut adalah contoh code yang benar, dimana variable tersebut ikut dimasukkan,
 
 
 ## Photon RPC
+
+metode RPC mirip dengan serialization diatas, namun  RPC mirip dengan regular method dimana ada caller dan callee dari method, method ini akan dipanggil (invoke) dari remote, bentuk seperti ini seolah-olah pemanggil melakukan method invocation seperti biasa, dan penerima seolah-olah akan mendapakan function call regular.
+
+Apabila pada metode view serialization sebelumnya, pengirim menulis atau membaca data secara periodic sesuai network rate, untuk RPC proses pemanggilan RPC lebih insidental tergantung kapan fungsi RPC ini akan dipanggil
+
+![rpc](https://user-images.githubusercontent.com/4237078/105677397-5e426800-5f1e-11eb-98d4-0ebf7cc604a7.png)
+
+untuk menandai class method yang bisa di invoke secara remote (rpc) digunakan method attribute `[PunRPC]`, method `[PunRPC] ini dan pemanggil method ini harus berada di gameobject dengan photonview yang sama, sehingga mirip dengan serialization dimana komunikasi adalah antar local gameobject dan replicated gameobject via network
+
+ketika memanggil fungsi rpc, kita dapat menentukan penerimanya, ada pilihan untuk seluruhnya, seluruhnya kecuali diri sendiri, atau kepada gameobject yang ada di client tertentu. Pemilihan target ini ada di argument `RpcTarget`, pilihan lengkapnya adalah
+
+```C#
+   public enum RpcTarget
+    {
+        /// <summary>Sends the RPC to everyone else and executes it immediately on this client. 
+        /// Player who join later will not execute this RPC.</summary>
+        All,
+
+        /// <summary>Sends the RPC to everyone else. This client does not execute the RPC. 
+        /// Player who join later will not execute this RPC.</summary>
+        Others,
+
+        /// <summary>Sends the RPC to MasterClient only. 
+        /// Careful: The MasterClient might disconnect before it executes the RPC and 
+        /// that might cause dropped RPCs.</summary>
+        MasterClient,
+
+        /// <summary>Sends the RPC to everyone else and executes it immediately on this 
+        /// client. New players get the RPC when they join as it's buffered 
+        /// (until this client leaves).</summary>
+        AllBuffered,
+
+        /// <summary>Sends the RPC to everyone. This client does not execute the RPC. 
+        /// New players get the RPC when they join as it's buffered (until this client leaves).</summary>
+        OthersBuffered,
+
+        /// <summary>Sends the RPC to everyone (including this client) through the server.</summary>
+        /// <remarks>
+        /// This client executes the RPC like any other when it received it from the server.
+        /// Benefit: The server's order of sending the RPCs is the same on all clients.
+        /// </remarks>
+        AllViaServer,
+
+        /// <summary>Sends the RPC to everyone (including this client) through the server 
+        /// and buffers it for players joining later.</summary>
+        /// <remarks>
+        /// This client executes the RPC like any other when it received it from the server.
+        /// Benefit: The server's order of sending the RPCs is the same on all clients.
+        /// </remarks>
+        AllBufferedViaServer
+    }
+```
+
+hal yang perlu diperhatikan ketika menggunakan RPC, metode akan dikirimkan dengan protocol yang reliable, sehingga akan dibuat penerima dijamin akan menerima method invocation dan akan menerima sesuai urutan pemanggilan, hal ini dilakukan dengan queuing atau antrian didalam internal sistem PhotonNetwork. 
+
+Sehingga apabila method rpc digunakan secara periodic atau sesering mungkin antrian bisa bertambah panjang apabila kecepatan pemrosesan di client lebih lambat daripada method invocation yang masuk, kemudian setiap client di sisi remote harus memproses method call yang lebih awal sebelum lanjut ke method call selanjutnya
+
 ## Photon Event

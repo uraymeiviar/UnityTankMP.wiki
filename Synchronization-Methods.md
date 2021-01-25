@@ -105,3 +105,5 @@ hal yang perlu diperhatikan ketika menggunakan RPC, metode akan dikirimkan denga
 Sehingga apabila method rpc digunakan secara periodic atau sesering mungkin antrian bisa bertambah panjang apabila kecepatan pemrosesan di client lebih lambat daripada method invocation yang masuk, kemudian setiap client di sisi remote harus memproses method call yang lebih awal sebelum lanjut ke method call selanjutnya
 
 ## Photon Event
+
+sistem Event sama dengan sistem RPC perbedaannya adalah event yang di trigger tidak harus berada di gameobject yang memiliki `PhotonView` yang sama. sistem `Event` lebih berlaku global dalam konteks applikasi client, dimana setiap game client akan memiliki daftar event yang bisa di trigger, dan subscriber dari event ini bisa berada di code manapun
